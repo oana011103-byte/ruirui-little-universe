@@ -1,0 +1,19 @@
+html[data-locked] body > :not(#entry-gate) { display: none !important }
+#entry-gate {
+  position: fixed; inset: 0; overflow: auto; display: grid; place-items: center;
+  background: radial-gradient(1px 1px at 24% 31%, #fff, transparent) 0 0 / 93px 103px,
+    radial-gradient(1.5px 1.5px at 72% 68%, #9cbde8, transparent) 0 0 / 157px 137px,
+    radial-gradient(ellipse at 50% 40%, #192948, #090d18 72%);
+  color: #fff6e2; text-align: center; font: 18px system-ui, sans-serif;
+}
+#entry-gate form { width: min(78vw, 280px); padding: 24px 0; display: grid; gap: 18px }
+#entry-gate img { width: 136px; margin: auto }
+#entry-gate label { font-size: 23px; letter-spacing: .1em }
+#entry-gate input, #entry-gate button {
+  box-sizing: border-box; width: 100%; height: 52px; border-radius: 26px;
+  border: 1px solid #8997b5; font: inherit; text-align: center;
+}
+#entry-gate input { background: #0c1328; color: white; letter-spacing: .45em; padding-left: .45em }
+#entry-gate input::placeholder { color: #b3bed4; letter-spacing: .12em; font-size: 16px }
+#entry-gate button { background: #ffe3aa; color: #18203a; cursor: pointer; border: none }
+#entry-gate p { margin: 0; min-height: 24px; color: #ffc3bc; font-size: 16px }
